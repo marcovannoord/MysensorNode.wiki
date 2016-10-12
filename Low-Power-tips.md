@@ -15,3 +15,4 @@ To power the node from batteries, here are some tips:
 3. Connect these two pins, to enable the power input:
 
 ![batterypower](https://github.com/marcovannoord/MysensorNode/blob/master/how-to-use-battery-power.jpg)
+4. Now your node should work! Remember to remove the connection between the two pins you just made, and re-connect Nano3v3ToNRF if you want to use the USB-connection again. If you forget to remove the jumper from step 3, the wireless chip will be fried. 
