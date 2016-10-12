@@ -14,3 +14,4 @@ To power the node from batteries, here are some tips:
 2. At the bottom, next to BT1, there is a "-" and "+" sign. Using some wires, connect these to a power supply (batteries or anything else), taking care not to exceed 3.3v as the input voltage! 
 3. Connect these two pins, to enable the power input:
 
+![batterypower](https://github.com/marcovannoord/MysensorNode/blob/master/how-to-use-battery-power.jpg)
